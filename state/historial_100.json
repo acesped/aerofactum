@@ -339,5 +339,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=Lt5sUVkhiss",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/future_06_20261128_150053_896168/¿Por qué el vuelo supersónico sigue atrapando a la aviación del futuro.mp4"
+  },
+  {
+    "episodio": "atc_03",
+    "caso": "atc_03",
+    "titulo": "¿Por qué las calles de rodaje son el corazón oculto de los aeropuertos?",
+    "fecha_utc": "2026-11-28T21:02:54.672065+00:00",
+    "youtube_id": "PQ84-eSiifA",
+    "youtube_url": "https://www.youtube.com/watch?v=PQ84-eSiifA",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/atc_03_20261128_205941_728078/¿Por qué las calles de rodaje son el corazón oculto de los aeropuertos.mp4"
   }
 ]
