@@ -329,5 +329,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=-6wpZhHuR-Y",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/future_03_20261128_030123_769466/¿Cómo el hidrógeno podría transformar los vuelos regionales en la próxima década.mp4"
+  },
+  {
+    "episodio": "future_06",
+    "caso": "future_06",
+    "titulo": "¿Por qué el vuelo supersónico sigue atrapando a la aviación del futuro?",
+    "fecha_utc": "2026-11-28T15:03:23.051405+00:00",
+    "youtube_id": "Lt5sUVkhiss",
+    "youtube_url": "https://www.youtube.com/watch?v=Lt5sUVkhiss",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/future_06_20261128_150053_896168/¿Por qué el vuelo supersónico sigue atrapando a la aviación del futuro.mp4"
   }
 ]
