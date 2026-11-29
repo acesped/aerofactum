@@ -349,5 +349,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=PQ84-eSiifA",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/atc_03_20261128_205941_728078/¿Por qué las calles de rodaje son el corazón oculto de los aeropuertos.mp4"
+  },
+  {
+    "episodio": "atc_05",
+    "caso": "atc_05",
+    "titulo": "¿Cómo decide ATC la pista de aterrizaje cuando el viento cambia de dirección?",
+    "fecha_utc": "2026-11-29T03:04:20.647696+00:00",
+    "youtube_id": "A4oRyTjI2yo",
+    "youtube_url": "https://www.youtube.com/watch?v=A4oRyTjI2yo",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/atc_05_20261129_030213_559077/¿Cómo decide ATC la pista de aterrizaje cuando el viento cambia de dirección.mp4"
   }
 ]
