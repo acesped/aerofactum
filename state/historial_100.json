@@ -369,5 +369,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=PL69C0TNrnM",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/future_08_20261129_150106_137657/¿Cómo los simuladores híbridos están redefiniendo la formación de pilotos.mp4"
+  },
+  {
+    "episodio": "atc_10",
+    "caso": "atc_10",
+    "titulo": "Cómo se gestiona el espacio aéreo: ¿qué conviene comprender de este fenómeno?",
+    "fecha_utc": "2026-11-29T21:24:36.944405+00:00",
+    "youtube_id": "OGlLui2b0tI",
+    "youtube_url": "https://www.youtube.com/watch?v=OGlLui2b0tI",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/atc_10_20261129_212226_526562/Cómo se gestiona el espacio aéreo ¿qué conviene comprender de este fenómeno.mp4"
   }
 ]
