@@ -359,5 +359,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=A4oRyTjI2yo",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/atc_05_20261129_030213_559077/¿Cómo decide ATC la pista de aterrizaje cuando el viento cambia de dirección.mp4"
+  },
+  {
+    "episodio": "future_08",
+    "caso": "future_08",
+    "titulo": "¿Cómo los simuladores híbridos están redefiniendo la formación de pilotos?",
+    "fecha_utc": "2026-11-29T15:04:04.704607+00:00",
+    "youtube_id": "PL69C0TNrnM",
+    "youtube_url": "https://www.youtube.com/watch?v=PL69C0TNrnM",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/future_08_20261129_150106_137657/¿Cómo los simuladores híbridos están redefiniendo la formación de pilotos.mp4"
   }
 ]
