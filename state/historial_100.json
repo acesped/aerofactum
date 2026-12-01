@@ -389,5 +389,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=MpQWAgp7Jfo",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/future_05_20261130_150314_844255/Qué aportan los materiales compuestos ¿qué conviene comprender de este fenómeno.mp4"
+  },
+  {
+    "episodio": "fin_09",
+    "caso": "fin_09",
+    "titulo": "¿Por qué cambia el punto de equilibrio de una ruta cuando suben los precios del combustible?",
+    "fecha_utc": "2026-12-01T03:05:16.428729+00:00",
+    "youtube_id": "DjYyPSGZ0H0",
+    "youtube_url": "https://www.youtube.com/watch?v=DjYyPSGZ0H0",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/fin_09_20261201_030126_008232/¿Por qué cambia el punto de equilibrio de una ruta cuando suben los precios del combustible.mp4"
   }
 ]
