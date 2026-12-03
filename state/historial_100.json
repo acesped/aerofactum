@@ -399,5 +399,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=DjYyPSGZ0H0",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/fin_09_20261201_030126_008232/¿Por qué cambia el punto de equilibrio de una ruta cuando suben los precios del combustible.mp4"
+  },
+  {
+    "episodio": "atc_04",
+    "caso": "atc_04",
+    "titulo": "¿Qué riesgos reales trae una incursión en pista y cómo se evitan?",
+    "fecha_utc": "2026-12-03T15:04:17.135238+00:00",
+    "youtube_id": "B1NdnJ7mcHQ",
+    "youtube_url": "https://www.youtube.com/watch?v=B1NdnJ7mcHQ",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/atc_04_20261203_150158_519845/¿Qué riesgos reales trae una incursión en pista y cómo se evitan.mp4"
   }
 ]
