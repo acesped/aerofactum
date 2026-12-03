@@ -409,5 +409,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=B1NdnJ7mcHQ",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/atc_04_20261203_150158_519845/¿Qué riesgos reales trae una incursión en pista y cómo se evitan.mp4"
+  },
+  {
+    "episodio": "atc_02",
+    "caso": "atc_02",
+    "titulo": "¿Por qué el rodaje en aeropuerto necesita autorización y cómo se evita una incursión?",
+    "fecha_utc": "2026-12-03T15:58:36.852350+00:00",
+    "youtube_id": "m_T4mRGgTOM",
+    "youtube_url": "https://www.youtube.com/watch?v=m_T4mRGgTOM",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/atc_02_20261203_155621_940043/¿Por qué el rodaje en aeropuerto necesita autorización y cómo se evita una incursión.mp4"
   }
 ]
