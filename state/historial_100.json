@@ -419,5 +419,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=m_T4mRGgTOM",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/atc_02_20261203_155621_940043/¿Por qué el rodaje en aeropuerto necesita autorización y cómo se evita una incursión.mp4"
+  },
+  {
+    "episodio": "future_04",
+    "caso": "future_04",
+    "titulo": "¿Cómo demuestra un avión nuevo que su diseño es seguro antes de volar?",
+    "fecha_utc": "2026-12-05T03:05:28.406573+00:00",
+    "youtube_id": "TQ9gJqhQ_3A",
+    "youtube_url": "https://www.youtube.com/watch?v=TQ9gJqhQ_3A",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/future_04_20261205_030134_160746/¿Cómo demuestra un avión nuevo que su diseño es seguro antes de volar.mp4"
   }
 ]
