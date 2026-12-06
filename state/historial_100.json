@@ -429,5 +429,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=TQ9gJqhQ_3A",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/future_04_20261205_030134_160746/¿Cómo demuestra un avión nuevo que su diseño es seguro antes de volar.mp4"
+  },
+  {
+    "episodio": "future_07",
+    "caso": "future_07",
+    "titulo": "¿Cómo determinan los datos de vuelo la seguridad de una aeronave hasta su retiro?",
+    "fecha_utc": "2026-12-06T03:05:01.521368+00:00",
+    "youtube_id": "5zUUmt-XXEo",
+    "youtube_url": "https://www.youtube.com/watch?v=5zUUmt-XXEo",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/future_07_20261206_030132_011224/¿Cómo determinan los datos de vuelo la seguridad de una aeronave hasta su retiro.mp4"
   }
 ]
