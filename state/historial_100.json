@@ -439,5 +439,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=5zUUmt-XXEo",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/future_07_20261206_030132_011224/¿Cómo determinan los datos de vuelo la seguridad de una aeronave hasta su retiro.mp4"
+  },
+  {
+    "episodio": "future_10",
+    "caso": "future_10",
+    "titulo": "¿Por qué cambia el diseño de cabina cuando la automatización avanza?",
+    "fecha_utc": "2026-12-06T21:25:28.177389+00:00",
+    "youtube_id": "QAJCbkwm6Ag",
+    "youtube_url": "https://www.youtube.com/watch?v=QAJCbkwm6Ag",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/future_10_20261206_212046_223570/¿Por qué cambia el diseño de cabina cuando la automatización avanza.mp4"
   }
 ]
