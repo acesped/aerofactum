@@ -449,5 +449,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=QAJCbkwm6Ag",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/future_10_20261206_212046_223570/¿Por qué cambia el diseño de cabina cuando la automatización avanza.mp4"
+  },
+  {
+    "episodio": "fin_10",
+    "caso": "fin_10",
+    "titulo": "Por qué importa la utilización diaria: ¿qué conviene comprender de este fenómeno?",
+    "fecha_utc": "2026-12-07T03:04:52.433424+00:00",
+    "youtube_id": "ZSiKbt4USWo",
+    "youtube_url": "https://www.youtube.com/watch?v=ZSiKbt4USWo",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/fin_10_20261207_030119_617236/Por qué importa la utilización diaria ¿qué conviene comprender de este fenómeno.mp4"
   }
 ]
