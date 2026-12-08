@@ -459,5 +459,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=ZSiKbt4USWo",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/fin_10_20261207_030119_617236/Por qué importa la utilización diaria ¿qué conviene comprender de este fenómeno.mp4"
+  },
+  {
+    "episodio": "future_09",
+    "caso": "future_09",
+    "titulo": "¿Cómo integran los drones en el tráfico aéreo urbano sin colisionar?",
+    "fecha_utc": "2026-12-08T03:04:56.116320+00:00",
+    "youtube_id": "KNjpKVgns68",
+    "youtube_url": "https://www.youtube.com/watch?v=KNjpKVgns68",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/future_09_20261208_030203_390319/¿Cómo integran los drones en el tráfico aéreo urbano sin colisionar.mp4"
   }
 ]
