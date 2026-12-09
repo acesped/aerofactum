@@ -469,5 +469,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=KNjpKVgns68",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/future_09_20261208_030203_390319/¿Cómo integran los drones en el tráfico aéreo urbano sin colisionar.mp4"
+  },
+  {
+    "episodio": "atc_06",
+    "caso": "atc_06",
+    "titulo": "Qué es el slot aeroportuario: ¿qué conviene comprender de este fenómeno?",
+    "fecha_utc": "2026-12-09T00:13:49.177887+00:00",
+    "youtube_id": "kT_w23HI6nA",
+    "youtube_url": "https://www.youtube.com/watch?v=kT_w23HI6nA",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/atc_06_20261209_000853_275910/Qué es el slot aeroportuario ¿qué conviene comprender de este fenómeno.mp4"
   }
 ]
