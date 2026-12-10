@@ -479,5 +479,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=kT_w23HI6nA",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/atc_06_20261209_000853_275910/Qué es el slot aeroportuario ¿qué conviene comprender de este fenómeno.mp4"
+  },
+  {
+    "episodio": "mnt_09",
+    "caso": "mnt_09",
+    "titulo": "¿Qué revela un boroscopio al inspeccionar motores CFM56 sin desmontar?",
+    "fecha_utc": "2026-12-10T04:19:57.414836+00:00",
+    "youtube_id": "b6TRlJr41cw",
+    "youtube_url": "https://www.youtube.com/watch?v=b6TRlJr41cw",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/mnt_09_20261210_041540_995541/¿Qué revela un boroscopio al inspeccionar motores CFM56 sin desmontar.mp4"
   }
 ]
