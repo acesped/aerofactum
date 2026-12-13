@@ -489,5 +489,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=b6TRlJr41cw",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/mnt_09_20261210_041540_995541/¿Qué revela un boroscopio al inspeccionar motores CFM56 sin desmontar.mp4"
+  },
+  {
+    "episodio": "fin_04",
+    "caso": "fin_04",
+    "titulo": "¿Por qué un avión viaja lleno pero el factor de ocupación revela pérdidas?",
+    "fecha_utc": "2026-12-13T05:19:58.410670+00:00",
+    "youtube_id": "Aa38BNUyqQA",
+    "youtube_url": "https://www.youtube.com/watch?v=Aa38BNUyqQA",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/fin_04_20261213_051554_473071/¿Por qué un avión viaja lleno pero el factor de ocupación revela pérdidas.mp4"
   }
 ]
