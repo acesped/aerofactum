@@ -499,5 +499,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=Aa38BNUyqQA",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/fin_04_20261213_051554_473071/¿Por qué un avión viaja lleno pero el factor de ocupación revela pérdidas.mp4"
+  },
+  {
+    "episodio": "motor_06",
+    "caso": "motor_06",
+    "titulo": "¿Cómo transmite potencia un avión para gobernar sus sistemas de vuelo?",
+    "fecha_utc": "2026-12-14T03:04:42.844239+00:00",
+    "youtube_id": "0nk8RNXkGUA",
+    "youtube_url": "https://www.youtube.com/watch?v=0nk8RNXkGUA",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/motor_06_20261214_030059_269300/¿Cómo transmite potencia un avión para gobernar sus sistemas de vuelo.mp4"
   }
 ]
