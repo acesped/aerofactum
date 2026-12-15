@@ -509,5 +509,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=0nk8RNXkGUA",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/motor_06_20261214_030059_269300/¿Cómo transmite potencia un avión para gobernar sus sistemas de vuelo.mp4"
+  },
+  {
+    "episodio": "atc_07",
+    "caso": "atc_07",
+    "titulo": "¿Cómo organiza un aeropuerto hub sus vuelos frente al modelo punto a punto?",
+    "fecha_utc": "2026-12-15T03:06:34.091148+00:00",
+    "youtube_id": "KnqbHSTtg-o",
+    "youtube_url": "https://www.youtube.com/watch?v=KnqbHSTtg-o",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/atc_07_20261215_030147_085321/¿Cómo organiza un aeropuerto hub sus vuelos frente al modelo punto a punto.mp4"
   }
 ]
