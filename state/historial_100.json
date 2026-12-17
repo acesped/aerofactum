@@ -519,5 +519,15 @@
     "youtube_url": "https://www.youtube.com/watch?v=KnqbHSTtg-o",
     "youtube_estado": "completo",
     "salida": "output/AEROFACTUM/atc_07_20261215_030147_085321/¿Cómo organiza un aeropuerto hub sus vuelos frente al modelo punto a punto.mp4"
+  },
+  {
+    "episodio": "fin_06",
+    "caso": "fin_06",
+    "titulo": "¿Comprar o arrendar un avión: ¿Cuál es la mejor decisión financiera?",
+    "fecha_utc": "2026-12-17T18:33:42.968145+00:00",
+    "youtube_id": "d7o3rQNvEjU",
+    "youtube_url": "https://www.youtube.com/watch?v=d7o3rQNvEjU",
+    "youtube_estado": "completo",
+    "salida": "output/AEROFACTUM/fin_06_20261217_182914_779652/¿Comprar o arrendar un avión ¿Cuál es la mejor decisión financiera.mp4"
   }
 ]
